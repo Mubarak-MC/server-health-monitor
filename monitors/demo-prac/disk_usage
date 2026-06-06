@@ -1,0 +1,15 @@
+import psutil
+
+# get disk usage for root
+usage = psutil.disk_usage('/').percent
+
+print(f"total usage {usage:.2f}%")
+print(f"free space {100-usage:.2f}%")
+
+capture_output = True
+text = True
+
+if usage >= 80:
+	print("Received alarm")
+else:
+	print("Okay")

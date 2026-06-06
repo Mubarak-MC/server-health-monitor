@@ -1,0 +1,11 @@
+import psutil
+
+usage=psutil.cpu_percent(interval=1)
+print(f"total usage:{usage:.2f}%")
+capture_output= True
+text= True
+
+if usage>= 40:
+   print("Alert")
+else:
+   print(f"Normal because usage is {usage:.2f}%")

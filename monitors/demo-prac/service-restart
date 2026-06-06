@@ -1,0 +1,13 @@
+import subprocess
+
+status = subprocess.getoutput(
+    "systemctl is-active nginx"
+)
+
+if status != "active":
+    subprocess.run(
+        ["systemctl", "restart", "nginx"]
+    )
+    print("Nginx restarted")
+else:
+    print("Nginx running")

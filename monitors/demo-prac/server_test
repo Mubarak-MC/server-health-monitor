@@ -1,0 +1,10 @@
+import os
+
+server = "8.8.8.8"
+
+response = os.system(f"ping -c 1 {server}")
+
+if response == 0:
+    print("Server is UP")
+else:
+    print("Server is DOWN")

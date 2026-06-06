@@ -1,0 +1,5 @@
+import psutil
+
+usage=psutil.virtual_memory().percent
+print(f"Memory utilized: {usage:.2f}%")
+print(f"Free memory: {100-usage:.2f}%")
